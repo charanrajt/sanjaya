@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
 title: "Sanjaya: Reading Reasoning Load from a Model's Hidden States"
 authors:
-  - family-names: Thimmisetty
-    given-names: Charanraj
   - family-names: Bandaru
     given-names: Ganesh Sai Manideep
+  - family-names: Thimmisetty
+    given-names: Charanraj
 license: Apache-2.0
 type: software
 date-released: 2026-12-20
