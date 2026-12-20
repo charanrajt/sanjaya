@@ -3,7 +3,7 @@
 **Predicting perturbation fragility from a model's hidden states, without perturbing anything.**
 
 Code for the AIMO Interpretability Challenge (NeurIPS 2026) entry "Sanjaya", by
-**Charanraj Thimmisetty**  and **Ganesh Sai Manideep Bandaru** . Licence: Apache-2.0 (see `LICENSE`, `NOTICE`).
+**Ganesh Sai Manideep Bandaru** and **Charanraj Thimmisetty**. Licence: Apache-2.0 (see `LICENSE`, `NOTICE`).
 
 ## Links
 
