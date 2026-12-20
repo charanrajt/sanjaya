@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Sanjaya: Reading Reasoning Load from a Model's Hidden States"
+authors:
+  - family-names: Thimmisetty
+    given-names: Charanraj
+    affiliation: Zscaler
+  - family-names: Bandaru
+    given-names: Ganesh Sai Manideep
+    affiliation: "Amrita Vishwa Vidyapeetham, Amaravati"
+license: Apache-2.0
+type: software
+date-released: 2026-12-20
+preferred-citation:
+  type: conference-paper
+  title: "Sanjaya: Reading Reasoning Load from a Model's Hidden States"
+  authors:
+    - family-names: Thimmisetty
+      given-names: Charanraj
+    - family-names: Bandaru
+      given-names: Ganesh Sai Manideep
+  collection-title: "AIMO Interpretability Challenge, NeurIPS 2026 Competition Track"
+  year: 2026
